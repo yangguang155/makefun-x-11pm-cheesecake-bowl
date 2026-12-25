@@ -37,3 +37,5 @@ library only.
   whey cheesecake draft won 10/10, beating every decoy. Five
   mutation variants were then blind-judged against the original and
   the strong benchmark (21 pairs); the 11pm-scene variant won 6/6.
+- Editor revision (2026-12-25): re-counted the final line at 180
+  characters, one line, no trailing newline; recipe unchanged.
